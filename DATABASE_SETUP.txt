@@ -1,0 +1,17 @@
+STOCKLY MYSQL DATABASE SETUP
+
+1. Open MySQL Workbench and connect to your local MySQL server.
+2. Open database/stockly_database.sql.
+3. Execute the complete script.
+4. In app.py, set your MySQL username and password in DB_CONFIG.
+5. Install dependencies with:
+   python -m pip install -r requirements.txt
+6. Start the application:
+   python app.py
+
+The SQL script creates the inventory_db database and its tables:
+- products
+- suppliers
+- stock_movements
+
+It also inserts sample products and one sample supplier.
